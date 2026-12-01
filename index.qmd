@@ -35,7 +35,7 @@ format:
         href: http://courses.statatexblog.com    
 ---
   
-I am associate professor (docent) at the [Institute for Evaluation of Labour Market and Education Policy (IFAU)](https://www.ifau.se/en/) in Uppsala and am affiliated with the [Uppsala Center for Labor Studies (UCLS)](https://www.uu.se/en/department/economics/research/research-centres/uppsala-center-for-labor-studies) at Uppsala University, [ROA at Maastricht University](https://roa.nl), [IZA$@$LISER](https://www.iza.org), and [ROCKWOOL Foundation Berlin](https://www.rfberlin.com). 
+I am associate professor (docent) at the [Institute for Evaluation of Labour Market and Education Policy (IFAU)](https://www.ifau.se/en/) in Uppsala and am affiliated with the [Uppsala Center for Labor Studies (UCLS)](https://www.uu.se/en/department/economics/research/research-centres/uppsala-center-for-labor-studies) at Uppsala University, [ROA at Maastricht University](https://roa.nl), [IZA$@$LISER](https://www.iza.org), [ROCKWOOL Foundation Berlin](https://www.rfberlin.com), and the [EVER Network](https://www.everglobalnetwork.com). 
 
 My research interests are centred around learning and incentives in the workplace, origins and consequences of course choice in education, and gender differences in the labour market.
 
@@ -46,6 +46,18 @@ Please [find my CV (pdf) here](https://jansauermann.github.io/files/fullcv_sauer
 ### News
 
 <!-- NEWS:START -->
+
+::: {.news-item data-news-id="educws27_call" data-news-pub="2026-12-01" data-news-close="2028-02-01" hidden="hidden"}
+
+**December 1, 2026**: You can now submit your paper to the [9th Stockholm Uppsala Education Economics Workshop](https://jansauermann.github.io/educworkshop_2027.html), which takes place on May 11, 2027. The keynote presentation will be held by **Susan Dynarski (Harvard)**.
+
+:::
+
+::: {.news-item data-news-id="evernetwork" data-news-pub="2026-11-23" data-news-close="2028-01-23" hidden="hidden"}
+
+**November 23, 2026**: I have been invited to join [EVER Network (Economists in Vocational Education Research)](https://www.everglobalnetwork.com) as a Research Fellow.
+
+:::
 
 ::: {.news-item data-news-id="report_takeup" data-news-pub="2026-11-06" data-news-close="2028-01-06" hidden="hidden"}
 
