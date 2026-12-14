@@ -12,15 +12,18 @@ class PublicationDisplayTests(unittest.TestCase):
                 'url': url if url is not None else 'https://example.com/' + str(len(label))}
 
     def test_link_order_and_text_notes_survive(self):
-        links = [self.link('Outlet', 'Press'), self.link('preprint'), self.link('Summary', 'Non-technical summary'),
+        links = [self.link('Outlet', 'Press'), self.link('preprint'), self.link('Ökonomenstimme', 'Non-technical summary'), self.link('OUP Blog', 'Non-technical summary'),
                  self.link('online appendix'), self.link('publisher version (open access)'),
                  self.link('previously released as IZA DP 123', url='')]
         html = research.additional_info(self.pub, links)
         labels = ['publisher version (open access)', 'online appendix', 'preprint',
-                  'previously released as IZA DP 123', 'non-technical summary', 'Press:']
+                  'previously released as IZA DP 123', 'Ökonomenstimme', 'OUP Blog', 'Press:']
         self.assertEqual(sorted(labels, key=html.index), labels)
         self.assertEqual(html.count('<p>'), 2)
-        self.assertIn('>non-technical summary</a>]', html)
+        self.assertIn('>Ökonomenstimme</a>]', html)
+        self.assertIn('>OUP Blog</a>]', html)
+        self.assertIn('</a>] [<a ', html)
+        self.assertNotIn('>non-technical summary</a>', html)
         self.assertNotRegex(html, r'<a[^>]*>\[|\]</a>')
         self.assertNotIn('Non-technical summary:', html)
         self.assertIn('<span class="pub-note">[previously released as IZA DP 123]</span>', html)

@@ -218,13 +218,11 @@ def additional_info(pub, links):
         if group.casefold()=='more information':
             for link in sorted(groups[group],key=information_link_rank):
                 label=label_text(link)
-                if link.get('url') and label.casefold() in {'non-technical report','non-technical summary'}:
-                    label='non-technical summary'
                 related.append(anchor(link,'['+label+']'))
         elif group.casefold().startswith('non-technical'):
             for link in groups[group]:
-                # Keep text-only notes, but give each summary URL the same compact label.
-                label='non-technical summary' if link.get('url') else label_text(link)
+                # Each summary uses its sheet label and its own unlinked brackets.
+                label=label_text(link)
                 related.append(anchor(link,'['+label+']'))
         else:
             content=[anchor(link,label_text(link)) for link in groups[group]]
