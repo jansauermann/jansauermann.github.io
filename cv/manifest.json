@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "publication_revision": "a7e9506fdc5c60258fe2d226618680b6134fcf79",
+  "publication_revision": "5d7a4f2dd8ab6b39bd2857cc3c97077e92070b50",
   "citations_tree": "3ec874c09d7a06c1ec02db401999beae0da8024d",
   "counts": {
     "journal_article": 15,
@@ -13,7 +13,7 @@
     "presentation_places_seminars": 34,
     "presentation_places_policy": 11,
     "presentation_places_comments": 3,
-    "press_outlets": 18
+    "press_outlets": 19
   },
   "statistics": {
     "scopus_total": 907,
@@ -31,6 +31,6 @@
     "presentations-seminars.tex": "b53e64f0352d474ded05c5f74287c2b87a7691f623434136fb0fa3afa25bfd01",
     "presentations-policy.tex": "36bb75b44f03fcde4e25af9bca743411bb4f24130b07e2c5c356b2a1a359ecc3",
     "presentations-comments.tex": "3879a91c6ed1c490d369d844dc6bae18164f0a0a82a86c83f7dec038864960c5",
-    "media-press.tex": "b1549d18623ada21dfd054eaa9f2e7acb272f17daa36ab2e6c31babfaae042a1"
+    "media-press.tex": "f294b8f720808fa6b0f0639105e0cec4a680c1bcc62a6f77295bd6bed1340733"
   }
 }
