@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
   "publication_revision": "37f0d0e2188830df210be0a0ccfbe87a8528afe8",
-  "citations_tree": "3ec874c09d7a06c1ec02db401999beae0da8024d",
+  "citations_tree": "e01417bc78ba3e7237a8ae381a274101dbd43c78",
   "counts": {
     "journal_article": 15,
     "working_paper": 5,
@@ -20,7 +20,7 @@
     "scholar_h_index": 17
   },
   "sha256": {
-    "publications.tex": "5db41d7c724e8df10963178266f92dac0835377163bcc57c558e6b642550b39e",
+    "publications.tex": "8ee5c27de18ebffe3c2b466f48b4290ebde7985dcc6fde533b251059796261ad",
     "working-papers.tex": "215b6cf8588cecb37857c00397794e6dba7b97885896703143cfac9a1639f7b0",
     "other-publications.tex": "4ddf2f6f8138d4c6d946865b0e0c8c57d8b9799cd647111d0833215fde9d9067",
     "citation-statistics.tex": "8f0fa66559b28770553cdccc1f3bbc5d34255ab3f367d0ce6126fa664295265b",
