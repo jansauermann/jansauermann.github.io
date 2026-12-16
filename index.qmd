@@ -47,6 +47,12 @@ Please [find my CV (pdf) here](https://jansauermann.github.io/files/fullcv_sauer
 
 <!-- NEWS:START -->
 
+::: {.news-item data-news-id="mwwleverantor" data-news-pub="2026-12-16" data-news-close="2028-02-16" hidden="hidden"}
+
+**December 16, 2026**: Together with Björn Öckert and Simon Ek, I received EUR 470,000 for my project on job search assistance providers from the (Marianne och Marcus Wallenbergs Stiftelse)[https://mmw.wallenberg.org/].
+
+:::
+
 ::: {.news-item data-news-id="educws27_call" data-news-pub="2026-12-01" data-news-close="2028-02-01" hidden="hidden"}
 
 **December 1, 2026**: You can now submit your paper to the [9th Stockholm Uppsala Education Economics Workshop](https://jansauermann.github.io/educworkshop_2027.html), which takes place on May 11, 2027. The keynote presentation will be held by **Susan Dynarski (Harvard)**.
