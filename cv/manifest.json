@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
   "publication_revision": "988678f76e0cc31e6ee95ae8c5a1e146d5308452",
-  "citations_tree": "e01417bc78ba3e7237a8ae381a274101dbd43c78",
+  "citations_tree": "32481784994562a0edd2e36bc721e884f6250323",
   "counts": {
     "journal_article": 15,
     "working_paper": 5,
@@ -16,14 +16,14 @@
     "press_outlets": 19
   },
   "statistics": {
-    "scopus_total": 907,
+    "scopus_total": 908,
     "scholar_h_index": 17
   },
   "sha256": {
     "publications.tex": "8ee5c27de18ebffe3c2b466f48b4290ebde7985dcc6fde533b251059796261ad",
     "working-papers.tex": "215b6cf8588cecb37857c00397794e6dba7b97885896703143cfac9a1639f7b0",
     "other-publications.tex": "4ddf2f6f8138d4c6d946865b0e0c8c57d8b9799cd647111d0833215fde9d9067",
-    "citation-statistics.tex": "8f0fa66559b28770553cdccc1f3bbc5d34255ab3f367d0ce6126fa664295265b",
+    "citation-statistics.tex": "3dd2c9b7453778b3024ed0312fecf1ac4a41c362d5f6852bb32a4ba2a8cf658b",
     "refereeing-journals.tex": "07da711462aeed52baa9e36872fe6ed03da541bd94977230f7d950618830cb6d",
     "refereeing-funding.tex": "33a0dc9a863c08819d9fb040345ee71f8d4979fbdd403058809290d0b5ebe1c7",
     "refereeing-conferences.tex": "4b4f667cb5df771fb64d46910bb6cdb814caff34a9e9a7f9df591e33c2c7f4c9",
