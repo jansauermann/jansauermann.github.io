@@ -49,13 +49,13 @@ Please [find my CV (pdf) here](https://jansauermann.github.io/files/fullcv_sauer
 
 ::: {.news-item data-news-id="ervet" data-news-pub="2027-01-10" data-news-close="2028-03-10" hidden="hidden"}
 
-**January 10, 2027**: I have started to serve as Associate Editor for the Springer journal [**Empirical Research in Vocational Education and Training**](https://link.springer.com/journal/40461). If you have a paper that fits please consider submitting it!
+**January 10, 2027**: I have started to serve as Associate Editor for the Springer journal [Empirical Research in Vocational Education and Training](https://link.springer.com/journal/40461). If you have a paper that fits please consider submitting it!
 
 :::
 
 ::: {.news-item data-news-id="mwwleverantor" data-news-pub="2026-12-16" data-news-close="2028-02-16" hidden="hidden"}
 
-**December 16, 2026**: Together with Björn Öckert and Simon Ek, I received EUR 470,000 for my project on job search assistance providers from the [**Marianne och Marcus Wallenbergs Stiftelse**](https://mmw.wallenberg.org/).
+**December 16, 2026**: Together with Björn Öckert and Simon Ek, I received EUR 470,000 for my project on job search assistance providers from the [Marianne och Marcus Wallenbergs Stiftelse](https://mmw.wallenberg.org/).
 
 :::
 
